@@ -1,28 +1,19 @@
-# Analyse Box-Office (Projet Power BI)
+# Box-office 1991 à 2023, Power BI
 
-> **Projet académique** réalisé dans le cadre de ma formation pour analyser les performances et les tendances du Box-Office mondial.
+Analyse de 510 films : recettes en salles et en vidéo, coûts, bénéfice et genres.
 
----
+![Tableau de bord](dashboard.png)
 
-## Aperçu du Tableau de Bord
+## Données
+Une table Box_Office_All_Time (année, genre, titre, coût, recettes salles et vidéo) et une table de mesures.
 
-![Capture d'écran du Dashboard](./dashboard.png)
+## Travail réalisé
+- Nettoyage avec Power Query
+- Mesures DAX, dont la recette totale et le bénéfice
+- Segment par genre, évolution annuelle et classements de films
 
----
+## Limite connue
+Certains films affichent une recette de 0 $. Ces valeurs restent à vérifier.
 
-## Objectifs du Projet
-L'objectif principal était de concevoir un outil d'aide à la décision interactif permettant de répondre aux questions suivantes :
-* Quels sont les genres de films les plus rentables ?
-* Quelles sont les tendances d'évolution du marché au fil des années ?
-* Quels studios ou acteurs maximisent le retour sur investissement (ROI) ?
-
-## Compétences techniques mises en œuvre
-* **Préparation des données (ETL) :** Connexion, nettoyage et transformation des données brutes avec **Power Query**.
-* **Modélisation :** Création d'un modèle de données en étoile (relations entre tables de faits et dimensions).
-* **Calculs avancés (DAX) :** Création de mesures clés (ex: Chiffre d'affaires cumulé, taux de rentabilité, classements dynamiques).
-* **Visualisation (UI/UX) :** Choix de visuels pertinents, mise en place de filtres interactifs (slicers) et respect d'une charte graphique épurée.
-
-## Structure du projet (Format .pbip)
-Ce dépôt utilise le format de projet Power BI (`.pbip`), ce qui permet de versionner proprement le code :
-* `...BOX_OFFICE.Report` : Contient la configuration visuelle des rapports.
-* `...BOX_OFFICE.SemanticModel` : Contient les requêtes Power Query et les mesures DAX.
+## Auteur
+Bosco Junior NZONDA, [portfolio](https://ndejr.github.io/portfolio/)
